@@ -1,0 +1,7 @@
+.venv/
+photos/
+*.db
+*.npz
+*.jpg
+*.jpeg
+*.png
